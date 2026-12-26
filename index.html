@@ -357,7 +357,7 @@ footer.pie .compartir{justify-content:center;margin-top:26px}
     <div class="sec-head">
       <p class="kicker">Su voz, recuperada</p>
       <h2>Escúchale</h2>
-      <p>Dos grabaciones recuperadas del archivo familiar: la entrevista en Antena 3 Radio de octubre de 1985, en la que Pepe Mira habla de la radio en profundidad, y su intervención en el programa «La vida, esa aventura» de la COPE, en abril de 1991, sobre Cáritas.</p>
+      <p>Cuatro grabaciones recuperadas del archivo familiar: la entrevista en Antena 3 Radio de octubre de 1985, en la que Pepe Mira habla de la radio en profundidad; su intervención en el programa «La vida, esa aventura» de la COPE, en abril de 1991, sobre la mujer y la labor de Cáritas Diocesana de Alicante; la presentación del programa del Obispado en la COPE, un 12 de junio; y el documento sonoro de su toma de posesión como director de Radiocadena Alicante.</p>
       <div class="rule"></div>
     </div>
     <div class="reproductor" id="reproductor" data-nombre="la entrevista" data-duracion="577">
@@ -383,12 +383,12 @@ footer.pie .compartir{justify-content:center;margin-top:26px}
         <audio id="audio-entrevista" src="entrevista-antena3-1985.mp3" preload="none"></audio>
       </div>
     </div>
-    <div class="reproductor" id="reproductor-cope" data-nombre="el programa de la COPE" data-duracion="843">
-      <div class="foto"><img src="assets/cope-foto.jpg" width="740" height="1054" loading="lazy" decoding="async" alt="Pepe Mira Galiana, con traje oscuro y corbata, dirigiendo unas palabras ante un micrófono de sobremesa en un acto, con papeles en la mano"></div>
+    <div class="reproductor" id="reproductor-cope" data-nombre="el programa de la COPE" data-duracion="230">
+      <div class="foto"><img src="assets/familia-21-escenario-microfono.jpg" width="992" height="1388" loading="lazy" decoding="async" alt="Pepe Mira Galiana, con traje claro, corbata de lunares y gafas, hablando con un micrófono de mano en un escenario con cortina y guirnaldas"></div>
       <div class="cuerpo">
         <p class="titulo">«La vida, esa aventura»</p>
-        <p class="meta">COPE · Abril de 1991 · 14:03</p>
-        <p class="credito">Programa sobre Cáritas. Grabación del archivo familiar.</p>
+        <p class="meta">COPE · Abril de 1991 · 3:50</p>
+        <p class="credito">Programa sobre la mujer y Cáritas Diocesana de Alicante. Grabación del archivo familiar.</p>
         <div class="controles">
           <button class="btn-play" id="btn-play-cope" type="button" aria-label="Reproducir el programa de la COPE">
             <svg class="icono-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
@@ -397,13 +397,59 @@ footer.pie .compartir{justify-content:center;margin-top:26px}
           <button class="btn-salto" id="btn-atras-cope" type="button" aria-label="Retroceder 15 segundos">−15s</button>
           <div class="barra">
             <input type="range" id="progreso-cope" min="0" max="1000" value="0" step="1" aria-label="Progreso del programa de la COPE">
-            <div class="tiempos"><span id="t-actual-cope">0:00</span><span id="t-total-cope">14:03</span></div>
+            <div class="tiempos"><span id="t-actual-cope">0:00</span><span id="t-total-cope">3:50</span></div>
           </div>
           <button class="btn-salto" id="btn-adelante-cope" type="button" aria-label="Avanzar 15 segundos">+15s</button>
         </div>
         <div class="ecualizador" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
         <a class="descargar" href="cope-caritas-1991.mp3" download>Descargar el MP3</a>
         <audio id="audio-cope" src="cope-caritas-1991.mp3" preload="none"></audio>
+      </div>
+    </div>
+    <div class="reproductor" id="reproductor-obispado" data-nombre="el programa del Obispado" data-duracion="93">
+      <div class="foto"><img src="assets/familia-03-presentando.jpg" width="1067" height="1600" loading="lazy" decoding="async" alt="Pepe Mira Galiana presentando de pie ante el micrófono de La Voz de Alicante, con cortina de flecos al fondo"></div>
+      <div class="cuerpo">
+        <p class="titulo">«El programa del Obispado»</p>
+        <p class="meta">COPE · 12 de junio · 1:33</p>
+        <p class="credito">Presentación del programa con Fernando Rodríguez, Chimo Rodríguez y Rafa Carratalá en el control; sumario con conexión con Roma, Cáritas y la agenda del obispo. Grabación del archivo familiar.</p>
+        <div class="controles">
+          <button class="btn-play" id="btn-play-obispado" type="button" aria-label="Reproducir el programa del Obispado">
+            <svg class="icono-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+            <svg class="icono-pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+          </button>
+          <button class="btn-salto" id="btn-atras-obispado" type="button" aria-label="Retroceder 15 segundos">−15s</button>
+          <div class="barra">
+            <input type="range" id="progreso-obispado" min="0" max="1000" value="0" step="1" aria-label="Progreso del programa del Obispado">
+            <div class="tiempos"><span id="t-actual-obispado">0:00</span><span id="t-total-obispado">1:33</span></div>
+          </div>
+          <button class="btn-salto" id="btn-adelante-obispado" type="button" aria-label="Avanzar 15 segundos">+15s</button>
+        </div>
+        <div class="ecualizador" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <a class="descargar" href="cope-obispado.mp3" download>Descargar el MP3</a>
+        <audio id="audio-obispado" src="cope-obispado.mp3" preload="none"></audio>
+      </div>
+    </div>
+    <div class="reproductor" id="reproductor-toma-posesion" data-nombre="la toma de posesión" data-duracion="690">
+      <div class="foto"><img src="assets/familia-22-discurso.jpg" width="1269" height="1600" loading="lazy" decoding="async" alt="Pepe Mira Galiana dirigiendo unas palabras ante un micrófono de sobremesa en un acto, con papeles en la mano y claveles sobre la mesa"></div>
+      <div class="cuerpo">
+        <p class="titulo">«Toma de posesión como director de Radiocadena Alicante»</p>
+        <p class="meta">Radiocadena Alicante · Documento sonoro · 11:30</p>
+        <p class="credito">Acto en el que Andrés Velasco Rubio y Ernesto Pérez de Lama dan posesión a Pepe como director de la emisora y a Antonio García Mailín como director adjunto regional; Pepe acepta emocionado el reto tras 30 años en la casa y cierra el acto el alcalde de Alicante. Grabación del archivo familiar.</p>
+        <div class="controles">
+          <button class="btn-play" id="btn-play-toma-posesion" type="button" aria-label="Reproducir la toma de posesión">
+            <svg class="icono-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+            <svg class="icono-pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+          </button>
+          <button class="btn-salto" id="btn-atras-toma-posesion" type="button" aria-label="Retroceder 15 segundos">−15s</button>
+          <div class="barra">
+            <input type="range" id="progreso-toma-posesion" min="0" max="1000" value="0" step="1" aria-label="Progreso de la toma de posesión">
+            <div class="tiempos"><span id="t-actual-toma-posesion">0:00</span><span id="t-total-toma-posesion">11:30</span></div>
+          </div>
+          <button class="btn-salto" id="btn-adelante-toma-posesion" type="button" aria-label="Avanzar 15 segundos">+15s</button>
+        </div>
+        <div class="ecualizador" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <a class="descargar" href="toma-posesion-director.mp3" download>Descargar el MP3</a>
+        <audio id="audio-toma-posesion" src="toma-posesion-director.mp3" preload="none"></audio>
       </div>
     </div>
   </div>
