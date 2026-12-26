@@ -162,21 +162,15 @@ figcaption{font-size:.88rem;color:#7a6a4d;font-style:italic;margin-top:8px}
 .cantera-fotos figure:first-child img{aspect-ratio:16/10;object-position:center 25%}
 .cantera figcaption{color:#cbb37a}
 
-/* Programas */
-.buscador{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px}
-.buscador input{flex:1 1 260px;padding:12px 16px;border:1.5px solid var(--linea);border-radius:999px;background:var(--papel);color:var(--tinta);font-size:1rem}
-.buscador input:focus{outline:2px solid var(--dorado);outline-offset:1px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1.5px solid var(--dorado);background:transparent;color:var(--dorado2);border-radius:999px;padding:8px 16px;font-family:Oswald,sans-serif;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--dorado);color:#fff}
-.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.prog{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:22px}
-.prog .cat{font-family:Oswald,sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dorado2);font-weight:600}
-.prog h3{font-size:1.3rem;margin:7px 0 8px}
-.prog p{margin:0;color:var(--tinta2);font-size:.97rem}
-.prog.destacado{background:var(--oscuro2);border-color:var(--oscuro2)}
-.prog.destacado h3{color:#fff}.prog.destacado p{color:#e2d3ab}.prog.destacado .cat{color:#e3b959}
-.sin-resultados{display:none;text-align:center;color:var(--tinta2);padding:34px 0;font-style:italic}
+/* Programas: solo nombrados, sin fichas */
+.lista-programas{max-width:880px;margin:0}
+.lista-programas .grupo{display:grid;grid-template-columns:210px minmax(0,1fr);gap:8px 36px;padding:20px 0;border-top:1px solid var(--linea)}
+.lista-programas .grupo:last-child{border-bottom:1px solid var(--linea)}
+.lista-programas dt{font-family:Oswald,sans-serif;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dorado2);font-weight:600;padding-top:7px;min-width:0;overflow-wrap:break-word}
+.lista-programas dd{margin:0;font-family:"Playfair Display",Georgia,serif;font-size:1.22rem;line-height:1.55;color:var(--tinta);min-width:0;overflow-wrap:break-word}
+.lista-programas dd em{font-style:italic}
+.lista-programas .sep{color:var(--dorado);padding:0 .18em}
+@media (max-width:640px){.lista-programas .grupo{grid-template-columns:minmax(0,1fr);gap:4px;padding:16px 0}.lista-programas dt{letter-spacing:.12em}.lista-programas dd{font-size:1.14rem}}
 
 /* Premios / social / emisora */
 .premios{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -271,7 +265,7 @@ footer.pie p{margin:0;font-size:.92rem}
   .hero figure{max-width:380px;margin:0 auto;width:100%}
   .etapa figure img{max-height:none}
   .cantera-fotos img,.cantera-fotos figure:first-child img{aspect-ratio:auto;height:auto}
-  .etapas,.prog-grid,.premios,.hom-grid,.fuentes,.lista-premios{grid-template-columns:1fr}
+  .etapas,.premios,.hom-grid,.fuentes,.lista-premios{grid-template-columns:1fr}
   .galeria{columns:2;column-gap:12px}
   .timeline:before{left:87px}
   .timeline li{grid-template-columns:72px 30px 1fr}
@@ -738,8 +732,9 @@ html.letra-grande body{font-size:21px;line-height:1.72}
     </div>
     <div class="cantera-grid">
       <div>
-        <p>El programa que le dio la fama: desde el auditorio de la emisora, con <strong>orquesta en directo</strong> —Fina Martínez al piano, Horacio Ronda dirigiendo— y, en una etapa, el humorista <strong>Tolo</strong> de copresentador.</p>
-        <p>Fue un fenómeno social: los domingos, la cola para entrar llegaba a <strong>dar la vuelta a la manzana</strong>.</p>
+        <p>Si un programa explica la popularidad de Pepe Mira Galiana, es este. <strong>Cantera de artistas</strong> fue el espacio que le dio la fama y el que hizo que su nombre se conociera en toda Alicante: durante <strong>21 años</strong>, cada domingo por la mañana, el auditorio de la emisora se convertía en el punto de encuentro de la ciudad.</p>
+        <p>Se hacía en directo y con público, con <strong>orquesta en directo</strong> —Fina Martínez al piano, Horacio Ronda dirigiendo— y, en una etapa, el humorista <strong>Tolo</strong> de copresentador. Pepe presentaba, animaba y daba paso a las voces que subían al escenario a cantar ante sus vecinos.</p>
+        <p>Fue un fenómeno social: los domingos, la cola para entrar llegaba a <strong>dar la vuelta a la manzana</strong>. Y fue también una verdadera cantera: por aquel micrófono pasaron artistas que después serían nombres conocidos, y muchos alicantinos guardan todavía el recuerdo de haber cantado —o de haber escuchado cantar a un familiar— en la Cantera de Pepe Mira.</p>
         <p style="font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#e3b959;margin-bottom:0">Por la Cantera pasaron, entre muchos otros</p>
         <ul class="nombres">
           <li>Jaime Morey</li><li>Licia Calderón</li><li>Trío Segura</li><li>Dúo Cristal</li>
@@ -770,22 +765,31 @@ html.letra-grande body{font-size:21px;line-height:1.72}
     <div class="sec-head">
       <p class="kicker">En antena</p>
       <h2>Sus programas</h2>
-      <p>Busca por título o filtra por tipo.</p>
+      <p>Además de <em>Cantera de artistas</em>, el programa que le dio la popularidad, a lo largo de su carrera creó, presentó o participó en estos otros espacios:</p>
       <div class="rule"></div>
     </div>
-    <div class="buscador">
-      <input type="search" id="buscar" placeholder="Buscar un programa… (ej.: cantera, deporte, pueblo)" aria-label="Buscar un programa">
-      <div class="chips" role="group" aria-label="Filtrar por tipo de programa">
-        <button class="chip" data-cat="todos" aria-pressed="true">Todos</button>
-        <button class="chip" data-cat="entretenimiento" aria-pressed="false">Entretenimiento</button>
-        <button class="chip" data-cat="cultura" aria-pressed="false">Cultura</button>
-        <button class="chip" data-cat="deporte" aria-pressed="false">Deporte</button>
-        <button class="chip" data-cat="social" aria-pressed="false">Social y religioso</button>
-        <button class="chip" data-cat="nacional" aria-pressed="false">Nacional y TV</button>
+    <dl class="lista-programas">
+      <div class="grupo">
+        <dt>Entretenimiento</dt>
+        <dd><em>Vivir en Alicante</em><span class="sep">·</span><em>Levantando el vuelo</em><span class="sep">·</span><em>Artistas en nuestros estudios</em><span class="sep">·</span><em>Del teléfono al giradiscos</em><span class="sep">·</span><em>Festival</em><span class="sep">·</span><em>Corra, busque, halle y acuda primero</em><span class="sep">·</span><em>Amigos</em><span class="sep">·</span><em>De todo con todos</em><span class="sep">·</span><em>Punto de encuentro</em><span class="sep">·</span><em>Locutor por una hora</em></dd>
       </div>
-    </div>
-    <div class="prog-grid" id="prog-grid"></div>
-    <p class="sin-resultados" id="sin-resultados">Ningún programa coincide con esa búsqueda.</p>
+      <div class="grupo">
+        <dt>Cultura</dt>
+        <dd><em>Radio Escena</em><span class="sep">·</span><em>Prisma semanal</em><span class="sep">·</span><em>Pantalla</em><span class="sep">·</span><em>Ateneo</em><span class="sep">·</span><em>Aventura</em><span class="sep">·</span><em>Alicantinos con calle</em><span class="sep">·</span><em>Pueblo a pueblo</em><span class="sep">·</span><em>En llengua vernàcula</em></dd>
+      </div>
+      <div class="grupo">
+        <dt>Deporte</dt>
+        <dd><em>Paso a la verdad</em><span class="sep">·</span><em>Domingo Deportivo Español</em></dd>
+      </div>
+      <div class="grupo">
+        <dt>Social y religioso</dt>
+        <dd><em>Caridad en la calle</em><span class="sep">·</span><em>Los traperos de Nazaret</em><span class="sep">·</span><em>La vida, esa aventura</em><span class="sep">·</span><em>El viernes también cuenta</em></dd>
+      </div>
+      <div class="grupo">
+        <dt>Nacional y televisión</dt>
+        <dd><em>Cabalgatas de la REM</em><span class="sep">·</span><em>Festival de la Canción de Benidorm</em><span class="sep">·</span><em>Crónica Dos</em></dd>
+      </div>
+    </dl>
   </div>
 </section>
 
@@ -1018,64 +1022,6 @@ html.letra-grande body{font-size:21px;line-height:1.72}
 </dialog>
 
 <script>
-var PROGRAMAS = [
-  {t:"Cantera de artistas", c:"entretenimiento", d:"Su programa más famoso: domingos por la mañana, 21 años, orquesta en directo y colas que daban la vuelta a la manzana.", dest:true},
-  {t:"Radio Escena", c:"cultura", d:"El programa del cuadro de voces de Radio Falange con el que empezó, a principios de los años cincuenta."},
-  {t:"Prisma semanal", c:"cultura", d:"Audición de carácter cultural de sus primeros años en la emisora."},
-  {t:"Vivir en Alicante", c:"entretenimiento", d:"Programa propio de entretenimiento e información con gran calado social."},
-  {t:"Levantando el vuelo", c:"entretenimiento", d:"Uno de los primeros programas que creó y presentó en La Voz de Alicante."},
-  {t:"Artistas en nuestros estudios", c:"entretenimiento", d:"Música y artistas invitados en los estudios de la emisora."},
-  {t:"Del teléfono al giradiscos", c:"entretenimiento", d:"Programa de entretenimiento de su etapa en La Voz de Alicante."},
-  {t:"Pantalla", c:"cultura", d:"Con guion de Juan Raggio Alemany."},
-  {t:"Ateneo", c:"cultura", d:"Escrito por José Mira Figueroa."},
-  {t:"Caridad en la calle", c:"social", d:"Presentado junto al Padre Espinosa."},
-  {t:"Los traperos de Nazaret", c:"social", d:"Junto al Padre Fontoba."},
-  {t:"Aventura", c:"cultura", d:"Con adaptaciones de José Almeida, Francisco Muñoz Congost, Gil Subiela y Tony Garmay."},
-  {t:"Festival", c:"entretenimiento", d:"Presentador general de este programa-espectáculo."},
-  {t:"Corra, busque, halle y acuda primero", c:"entretenimiento", d:"Programa-espectáculo del que fue presentador general."},
-  {t:"Paso a la verdad", c:"deporte", d:"Programa deportivo semanal pionero: jugadores, entrenador y peñas analizaban el partido del domingo."},
-  {t:"Domingo Deportivo Español", c:"deporte", d:"Información en directo los domingos desde el Rico Pérez y Altabix, por Radiocadena y Radio Nacional."},
-  {t:"Cabalgatas de la REM", c:"nacional", d:"Programas nacionales en cadena, copresentados con Bobby Deglané y Antolín García."},
-  {t:"Festival de la Canción de Benidorm", c:"nacional", d:"Presentó sus galas televisadas junto a Joaquín Soler Serrano; fue del comité organizador e hizo las retransmisiones radiofónicas."},
-  {t:"Crónica Dos", c:"nacional", d:"Programa de la segunda cadena de TVE, con guiones de Isidro Vidal y Pepe Vidal Mansanet."},
-  {t:"Amigos", c:"entretenimiento", d:"De su etapa como jefe de programas, sin abandonar el locutorio."},
-  {t:"De todo con todos", c:"entretenimiento", d:"Programa de su etapa de madurez en La Voz de Alicante."},
-  {t:"Punto de encuentro", c:"entretenimiento", d:"Programa de su etapa de madurez en La Voz de Alicante."},
-  {t:"Alicantinos con calle", c:"cultura", d:"Dedicado a los alicantinos y a su ciudad."},
-  {t:"Pueblo a pueblo", c:"cultura", d:"Recorrido por los pueblos de la provincia."},
-  {t:"Locutor por una hora", c:"entretenimiento", d:"Del que salieron locutores y locutoras que luego trabajaron en otras emisoras."},
-  {t:"En llengua vernàcula", c:"cultura", d:"Programa de los años setenta con los sainetes radiofónicos en valenciano de Antulio Sanjuan Ribes."},
-  {t:"La vida, esa aventura", c:"social", d:"Programa religioso en la cadena COPE, ya prejubilado."},
-  {t:"El viernes también cuenta", c:"social", d:"Programa en la cadena COPE, en su última etapa."}
-];
-var CAT = {entretenimiento:"Entretenimiento", cultura:"Cultura", deporte:"Deporte", social:"Social y religioso", nacional:"Nacional y TV"};
-var grid = document.getElementById("prog-grid");
-var sinRes = document.getElementById("sin-resultados");
-var catActiva = "todos";
-function normaliza(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
-function pintaProgramas(){
-  var q = normaliza(document.getElementById("buscar").value.trim());
-  var html = "", n = 0;
-  PROGRAMAS.forEach(function(p){
-    if(catActiva !== "todos" && p.c !== catActiva) return;
-    if(q && normaliza(p.t + " " + p.d).indexOf(q) === -1) return;
-    n++;
-    html += '<article class="prog' + (p.dest ? " destacado" : "") + '"><span class="cat">' + CAT[p.c] + "</span><h3>" + p.t + "</h3><p>" + p.d + "</p></article>";
-  });
-  grid.innerHTML = html;
-  sinRes.style.display = n ? "none" : "block";
-}
-document.getElementById("buscar").addEventListener("input", pintaProgramas);
-document.querySelectorAll(".chip").forEach(function(ch){
-  ch.addEventListener("click", function(){
-    document.querySelectorAll(".chip").forEach(function(o){o.setAttribute("aria-pressed","false");});
-    ch.setAttribute("aria-pressed","true");
-    catActiva = ch.getAttribute("data-cat");
-    pintaProgramas();
-  });
-});
-pintaProgramas();
-
 var FOTOS = [
   {src:"assets/padre1.jpg", mini:"assets/mini/padre1.jpg", w:570, h:640, alt:"Retrato de Pepe Mira Galiana en su mesa de trabajo", pie:"Pepe Mira Galiana en su mesa de trabajo."},
   {src:"assets/pepemira3.jpg", mini:"assets/mini/pepemira3.jpg", w:640, h:458, alt:"Pepe Mira Galiana presentando el Festival Español de la Canción de Benidorm", pie:"Presentando el Festival de la Canción de Benidorm."},
