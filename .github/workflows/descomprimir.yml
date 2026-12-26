@@ -1,0 +1,18 @@
+name: Descomprimir web
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o pepe-public.zip
+          rm pepe-public.zip
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Web adelgazada: fotos optimizadas y carga diferida" || exit 0
+          git push
