@@ -49,7 +49,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--crema);color:var(--tinta);font-family:Lora,Georgia,serif;font-size:17px;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--rojo)}
 button,input{min-height:44px;font:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
@@ -144,7 +144,7 @@ blockquote footer{font-family:Oswald,sans-serif;font-style:normal;font-size:.78r
 .etapa p:last-child{margin-bottom:0}
 .etapa.wide{grid-column:1/-1}
 .etapa figure{margin:0 0 18px}
-.etapa figure img{width:100%;max-height:420px;object-fit:cover;object-position:center 30%;border-radius:10px}
+.etapa figure img{width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 30%;border-radius:10px}
 figcaption{font-size:.88rem;color:#7a6a4d;font-style:italic;margin-top:8px}
 
 /* Cantera */
@@ -192,7 +192,7 @@ figcaption{font-size:.88rem;color:#7a6a4d;font-style:italic;margin-top:8px}
 .dos-col{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .dos-col p{color:var(--tinta2)}
 .dos-col figure{margin:0}
-.dos-col figure img{width:100%;border-radius:12px;border:1px solid var(--linea)}
+.dos-col figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--linea)}
 .pueblos{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:16px 0}
 .pueblos li{background:var(--papel);border:1px solid var(--linea);border-radius:999px;padding:6px 14px;font-size:.93rem}
 
@@ -216,7 +216,7 @@ figcaption{font-size:.88rem;color:#7a6a4d;font-style:italic;margin-top:8px}
 .galeria button:hover img,.galeria button:focus img{transform:scale(1.02)}
 dialog{border:0;border-radius:14px;padding:14px;background:var(--papel);max-width:min(92vw,860px)}
 dialog::backdrop{background:rgba(15,10,3,.82)}
-dialog img{max-height:74vh;width:auto;margin:0 auto;border-radius:8px}
+dialog img{max-height:74vh;max-width:100%;width:auto;height:auto;object-fit:contain;margin:0 auto;border-radius:8px}
 dialog figcaption{text-align:center}
 dialog .cerrar{display:block;margin:12px auto 2px;background:var(--tinta);color:#fff;border:0;border-radius:999px;padding:10px 26px;cursor:pointer;font-family:Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
 
@@ -245,7 +245,7 @@ footer.pie p{margin:0;font-size:.92rem}
 .entrevista h3:before{content:"";display:block;width:52px;height:3px;background:var(--dorado);border-radius:2px;margin-bottom:14px}
 .entrevista .primero:first-letter{font-family:"Playfair Display",serif;font-weight:900;font-size:3.4em;float:left;line-height:.82;padding:6px 12px 0 0;color:var(--rojo)}
 .entrevista figure{margin:34px 0}
-.entrevista figure img{width:100%;border-radius:12px;border:1px solid var(--linea)}
+.entrevista figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--linea)}
 .cita-grande{margin:44px 0;padding:38px 34px;background:linear-gradient(160deg,var(--oscuro),#2b1e0c);border-radius:16px;text-align:center}
 .cita-grande p{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.25;color:#fff;margin:0}
 .cita-grande footer{font-family:Oswald,sans-serif;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#e3b959;margin-top:16px}
@@ -263,6 +263,8 @@ footer.pie p{margin:0;font-size:.92rem}
   section{padding:46px 0}
   .hero-grid,.cantera-grid,.dos-col{grid-template-columns:1fr}
   .hero figure{max-width:420px;margin:0 auto;width:100%}
+  .etapa figure img{max-height:none}
+  .cantera-fotos img,.cantera-fotos figure:first-child img{aspect-ratio:auto;height:auto}
   .stats{grid-template-columns:repeat(2,1fr)}
   .etapas,.prog-grid,.premios,.hom-grid,.fuentes,.lista-premios{grid-template-columns:1fr}
   .galeria{columns:2;column-gap:12px}
@@ -827,7 +829,7 @@ footer.pie .compartir{justify-content:center;margin-top:26px}
     <div class="sec-head">
       <p class="kicker">Archivo fotográfico</p>
       <h2>Galería</h2>
-      <p>34 fotografías del blog «Recuerdos de la radio» y del archivo familiar. Toca una imagen para verla en grande.</p>
+      <p>35 fotografías del blog «Recuerdos de la radio» y del archivo familiar. Toca una imagen para verla en grande.</p>
       <div class="rule"></div>
     </div>
     <div class="galeria" id="galeria-grid"></div>
@@ -1022,7 +1024,8 @@ var FOTOS = [
   {src:"assets/familia-23-acto-exterior.jpg", mini:"assets/mini/familia-23-acto-exterior.jpg", w:640, h:480, alt:"Fotografía en blanco y negro de Pepe Mira Galiana ante un micrófono de pie en un acto al aire libre, rodeado de una multitud de niños y adultos", pie:"En un acto al aire libre, rodeado de público.", credito:"Archivo familiar"},
   {src:"assets/familia-24-grupo-local.jpg", mini:"assets/mini/familia-24-grupo-local.jpg", w:640, h:562, alt:"Fotografía en blanco y negro de un grupo de amigos posando en un local, con la barra y las botellas al fondo", pie:"Con un grupo de amigos en un local de la época.", credito:"Archivo familiar"},
   {src:"assets/familia-25-grupo-grande.jpg", mini:"assets/mini/familia-25-grupo-grande.jpg", w:640, h:427, alt:"Fotografía de grupo de una veintena de compañeros posando en un salón, en varias filas", pie:"Foto de grupo en una reunión de compañeros.", credito:"Archivo familiar"},
-  {src:"assets/familia-26-acto-invitados.jpg", mini:"assets/mini/familia-26-acto-invitados.jpg", w:640, h:427, alt:"Fotografía en sepia de Pepe Mira Galiana presentando un acto micrófono en mano, entre dos invitados y con globos al fondo", pie:"Presentando un acto junto a dos invitados.", credito:"Archivo familiar"}
+  {src:"assets/familia-26-acto-invitados.jpg", mini:"assets/mini/familia-26-acto-invitados.jpg", w:640, h:427, alt:"Fotografía en sepia de Pepe Mira Galiana presentando un acto micrófono en mano, entre dos invitados y con globos al fondo", pie:"Presentando un acto junto a dos invitados.", credito:"Archivo familiar"},
+  {src:"assets/familia-27-acto-abrazo.jpg", mini:"assets/mini/familia-27-acto-abrazo.jpg", w:640, h:480, alt:"Fotografía en blanco y negro de un acto social: dos hombres se abrazan junto a un micrófono de pie mientras los invitados, sentados a la mesa, aplauden", pie:"En un acto social, entre aplausos y un abrazo.", credito:"Archivo familiar"}
 ];
 var gal = document.getElementById("galeria-grid");
 FOTOS.forEach(function(f, i){
