@@ -236,19 +236,19 @@ footer.pie{background:var(--oscuro);color:#d8c491;text-align:center;padding:44px
 footer.pie .frase{font-family:"Playfair Display",serif;font-style:italic;font-size:1.4rem;color:#fff;max-width:30em;margin:0 auto 14px}
 footer.pie p{margin:0;font-size:.92rem}
 
-/* Entrevista */
-.entrevista{background:var(--crema)}
-.entrevista .col{max-width:780px;margin:0 auto}
-.entrevista .sec-head{max-width:780px;margin-left:auto;margin-right:auto;text-align:center}
-.entrevista .sec-head .rule{margin-left:auto;margin-right:auto}
-.entrevista .entradilla{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.3rem,3.4vw,1.7rem);line-height:1.4;color:var(--rojo);text-align:center;margin:0 auto 38px;max-width:32em}
-.entrevista p{color:var(--tinta2);margin:0 0 18px;font-size:1.06rem}
-.entrevista p strong{color:var(--tinta)}
-.entrevista h3{font-size:clamp(1.55rem,4vw,2rem);margin:46px 0 16px;color:var(--tinta)}
-.entrevista h3:before{content:"";display:block;width:52px;height:3px;background:var(--dorado);border-radius:2px;margin-bottom:14px}
-.entrevista .primero:first-letter{font-family:"Playfair Display",serif;font-weight:900;font-size:3.4em;float:left;line-height:.82;padding:6px 12px 0 0;color:var(--rojo)}
-.entrevista figure{margin:34px 0}
-.entrevista figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--linea)}
+/* Época dorada */
+.epoca{background:var(--crema)}
+.epoca .col{max-width:780px;margin:0 auto}
+.epoca .sec-head{max-width:780px;margin-left:auto;margin-right:auto;text-align:center}
+.epoca .sec-head .rule{margin-left:auto;margin-right:auto}
+.epoca .entradilla{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.3rem,3.4vw,1.7rem);line-height:1.4;color:var(--rojo);text-align:center;margin:0 auto 38px;max-width:32em}
+.epoca p{color:var(--tinta2);margin:0 0 18px;font-size:1.06rem}
+.epoca p strong{color:var(--tinta)}
+.epoca h3{font-size:clamp(1.55rem,4vw,2rem);margin:46px 0 16px;color:var(--tinta)}
+.epoca h3:before{content:"";display:block;width:52px;height:3px;background:var(--dorado);border-radius:2px;margin-bottom:14px}
+.epoca .primero:first-letter{font-family:"Playfair Display",serif;font-weight:900;font-size:3.4em;float:left;line-height:.82;padding:6px 12px 0 0;color:var(--rojo)}
+.epoca figure{margin:34px 0}
+.epoca figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--linea)}
 .cita-grande{margin:44px 0;padding:38px 34px;background:linear-gradient(160deg,var(--oscuro),#2b1e0c);border-radius:16px;text-align:center}
 .cita-grande p{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.25;color:#fff;margin:0}
 .cita-grande footer{font-family:Oswald,sans-serif;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#e3b959;margin-top:16px}
@@ -256,8 +256,15 @@ footer.pie p{margin:0;font-size:.92rem}
 .historia h3{margin-top:0}
 .historia p:last-child{margin-bottom:0}
 .historia .frase-clave{font-family:"Playfair Display",serif;font-style:italic;font-size:1.35rem;line-height:1.4;color:var(--rojo)}
-.entrevista .cierre{font-family:"Playfair Display",serif;font-style:italic;font-size:1.3rem;line-height:1.45;color:var(--tinta);text-align:center;margin-top:44px}
+.epoca .cierre{font-family:"Playfair Display",serif;font-style:italic;font-size:1.3rem;line-height:1.45;color:var(--tinta);text-align:center;margin-top:44px}
 @media (max-width:560px){.historia{padding:26px 22px}.cita-grande{padding:30px 22px}}
+.epoca .hitos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:36px 0 8px;padding:0;list-style:none}
+.epoca .hitos li{background:var(--papel);border:1px solid var(--linea);border-radius:14px;padding:20px 18px;text-align:center;box-shadow:0 2px 10px rgba(60,45,10,.06)}
+.epoca .hitos b{display:block;font-family:"Playfair Display",serif;font-weight:900;font-size:1.7rem;line-height:1.1;color:var(--rojo)}
+.epoca .hitos span{display:block;margin-top:7px;font-family:Oswald,sans-serif;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta2)}
+.epoca .destacada{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.45rem,4vw,1.9rem);line-height:1.35;color:var(--rojo);text-align:center;margin:42px auto;max-width:26em}
+@media (max-width:560px){.epoca .hitos{grid-template-columns:1fr}.epoca .hitos li{padding:16px 18px}}
+
 
 @media (max-width:860px){
   nav .brand{display:none}
@@ -351,7 +358,7 @@ html.letra-grande body{font-size:21px;line-height:1.72}
     <a href="#escuchale">Escúchale</a>
     <a href="#cronologia">Su vida</a>
     <a href="#biografia">Biografía</a>
-    <a href="#entrevista">La entrevista</a>
+    <a href="#epoca-dorada">Época dorada</a>
     <a href="#cantera">Cantera de artistas</a>
     <a href="#programas">Programas</a>
     <a href="#premios">Premios</a>
@@ -680,55 +687,54 @@ html.letra-grande body{font-size:21px;line-height:1.72}
   </div>
 </section>
 
-<section id="entrevista" class="entrevista">
+<section id="epoca-dorada" class="epoca">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker">De una entrevista</p>
-      <h2>Una vida entre micrófonos, personas y solidaridad</h2>
+      <p class="kicker">La Voz de Alicante · 1942 — 1989</p>
+      <h2>Pepe Mira Galiana y la época dorada de la radio en Alicante</h2>
       <div class="rule"></div>
     </div>
     <div class="col">
-      <p class="entradilla">La voz que convirtió la radio en un lugar de encuentro.</p>
-      <p class="primero">Hay personas que pasan por la radio y otras que dejan parte de su vida dentro de ella. Pepe Mira Galiana pertenece a ese segundo grupo: su historia es la de una época en la que la radio era compañía, cercanía y una ventana abierta a las personas.</p>
-      <p>Vivía en Alfonso el Sabio, junto a la emisora de la calle Ángel Lozano. Su afición al teatro en los Salesianos le llevó a conocer a Juan José Moltó, responsable del cuadro artístico, y el director José Luis Pérez Ferrer le propuso entrar como locutor. Así empezó una carrera de <strong>más de tres décadas</strong>.</p>
+      <p class="entradilla">La radio era compañía, información, entretenimiento y un punto de encuentro para toda una ciudad.</p>
+      <p class="primero">La historia de la radiodifusión alicantina no puede entenderse sin recordar a los profesionales que, durante décadas, dieron voz a sus emisoras y convirtieron la radio en una parte inseparable de la vida cotidiana de la ciudad. Entre esos nombres ocupa un lugar destacado <strong>Pepe Mira Galiana</strong>, cuya trayectoria estuvo estrechamente vinculada a una de las etapas más importantes de la radio local.</p>
+
+      <ul class="hitos">
+        <li><b>1942</b><span>Comienza Radio Falange Alicante</span></li>
+        <li><b>La Voz</b><span>La Voz de Alicante · Radiocadena REM</span></li>
+        <li><b>1989</b><span>Se integra en Radio Nacional de España</span></li>
+      </ul>
+
+      <h3>De Radio Falange a La Voz de Alicante</h3>
+      <p>Los orígenes de aquella emisora se remontan a <strong>1942</strong>, cuando comenzó sus emisiones <strong>Radio Falange Alicante</strong>, en el contexto de la expansión de los medios de comunicación vinculados al régimen franquista tras la Guerra Civil. Su nacimiento supuso la aparición de una nueva alternativa radiofónica frente al protagonismo que hasta entonces mantenía Radio Alicante.</p>
+      <p>Con el paso de los años, la emisora fue evolucionando tanto en su estructura como en sus contenidos. Cambió de instalaciones y de denominación, hasta convertirse en <strong>La Voz de Alicante</strong>, integrada en la red de <strong>Radiocadena REM</strong>. Durante ese recorrido fue incorporando nuevos espacios y ampliando una programación que inicialmente había estado muy condicionada por la información oficial.</p>
+      <p>La música, la zarzuela, el teatro, los deportes, los toros y los programas de entretenimiento fueron ganando terreno, dando forma a una radio más cercana a los ciudadanos. También fueron llegando nuevas voces y profesionales que terminarían convirtiéndose en referentes para varias generaciones de alicantinos.</p>
 
       <figure>
-        <img src="assets/familia-19-escenario-telon.jpg" width="690" height="920" loading="lazy" decoding="async" alt="Pepe Mira Galiana presentando sobre un escenario con telón rojo, ante un micrófono de pie">
-        <figcaption>Presentando sobre un escenario con telón rojo. Foto: archivo familiar.</figcaption>
+        <img src="assets/familia-08-microfono-remcar.jpg" width="640" height="480" loading="lazy" decoding="async" alt="Pepe Mira Galiana junto a un compañero bajo el rótulo «La Voz de Alicante – REM CAR», con el micrófono colgante entre ambos">
+        <figcaption>Junto al micrófono de La Voz de Alicante – REM CAR. Foto: archivo familiar.</figcaption>
       </figure>
 
-      <h3>La radio de las personas</h3>
-      <p>De aquella radio, Pepe repetía una palabra: <strong>entrañable</strong>. Era como el vecino que conocía a todos en el edificio: conseguía una comunicación auténtica entre quien hablaba y quien escuchaba, y convertía a los oyentes en una gran familia.</p>
-      <p>Su maestro local fue Antonio García Maylin; de las grandes voces de Madrid aprendió sin imitarlas, enriqueciendo su propia manera de comunicar.</p>
+      <p class="destacada">Fue en ese escenario donde Pepe Mira Galiana desarrolló una parte fundamental de su carrera profesional.</p>
 
-      <h3>Un todoterreno de las ondas</h3>
-      <p>Hizo de todo: entretenimiento, participación, cine, programas sociales y, durante más de veinte años, las conexiones deportivas del Hércules y el Elche para <em>Domingo Deportivo Español</em>.</p>
-      <p>Destacaba <em>Cantera de Artistas</em> —por allí pasaron Jaime Morey, el Trío Segura o María José Escudero— y programas de contacto directo como <em>Punto de encuentro</em>. Entonces no había grandes equipos: había que preparar guiones, grabarse y manejar los magnetófonos. <strong>Todos hacían de todo</strong>, y los errores en directo se tapaban subiendo la música hasta que pasara la risa.</p>
+      <h3>Compañeros de micrófono</h3>
+      <p>Su incorporación coincidió con una etapa de gran actividad en la emisora, en la que compartió micrófonos y trabajo con profesionales como <strong>Francisco Alcaraz Baró</strong>, <strong>Juan Maestre</strong>, <strong>Tomás Morán</strong>, <strong>Marisol García</strong> y <strong>Mary García Soler</strong>. Junto a ellos, contribuyó a construir una identidad radiofónica propia, en unos años en los que la radio era mucho más que un medio de comunicación: era compañía, información, entretenimiento y un punto de encuentro para toda una ciudad.</p>
 
-      <div class="historia">
-        <h3>Cuando la radio servía para cambiar vidas</h3>
-        <p class="frase-clave">La historia de un joven enfermo de leucemia.</p>
-        <p>Aquel muchacho contactó con <em>Amigos de todo con todos</em> para hablar con Pepe y, con su consentimiento, compartieron su situación con los oyentes. Cuando empezó a necesitar transfusiones —primero cada quince días, luego dos a la semana—, <strong>todas salieron de oyentes del programa</strong>. Hubo tantos voluntarios que tuvieron que organizar turnos.</p>
-        <p>El joven falleció, y en su entierro estuvo buena parte de Alicante. Para Pepe fue la prueba de que un micrófono podía unir a las personas.</p>
-        <p class="frase-clave">La solidaridad, convertida en algo tangible.</p>
+      <h3>De locutor a director</h3>
+      <p>La trayectoria de Pepe Mira no se limitó al trabajo ante los micrófonos. Con el tiempo asumió también responsabilidades de dirección, participando en la gestión y evolución de la emisora. Su paso por esa responsabilidad representa una dimensión especialmente significativa de su vinculación con la radio alicantina: la de quien conoce el medio desde dentro y ha vivido tanto su faceta profesional como su organización y funcionamiento.</p>
+
+      <figure>
+        <img src="assets/familia-16-estudio-emision.jpg" width="640" height="427" loading="lazy" decoding="async" alt="Fotografía en blanco y negro de una emisión en el estudio: locutores ante el micrófono de pie, uno leyendo unos papeles y un saxofonista al fondo">
+        <figcaption>Durante una emisión en el estudio. Foto: archivo familiar.</figcaption>
+      </figure>
+
+      <h3>El final de una etapa</h3>
+      <p>La emisora continuó su evolución durante las décadas siguientes. En <strong>1989</strong>, La Voz de Alicante quedó integrada en <strong>Radio Nacional de España</strong>, poniendo fin a una etapa histórica de la radiodifusión local y abriendo un nuevo capítulo bajo la estructura de RTVE.</p>
+      <p>Sin embargo, más allá de los cambios de nombre, las transformaciones técnicas y las distintas etapas administrativas, la historia de aquella radio permanece ligada a las personas que la hicieron posible.</p>
+      <p>Y entre ellas está <strong>Pepe Mira Galiana</strong>. Un profesional cuya trayectoria permite acercarse a una época en la que la radio se hacía con voces reconocibles, equipos técnicos que exigían oficio, imaginación y muchas horas de trabajo. Una época en la que detrás de cada programa había un equipo humano y en la que los micrófonos de una emisora podían convertirse en una ventana abierta a toda una ciudad.</p>
+
+      <div class="cita-grande">
+        <p>Porque la historia de la radio no está hecha únicamente de emisoras, frecuencias y fechas. Está hecha, sobre todo, de las personas que estuvieron al otro lado del micrófono.</p>
       </div>
-
-      <figure>
-        <img src="assets/familia-23-acto-exterior.jpg" width="1320" height="990" loading="lazy" decoding="async" alt="Pepe Mira Galiana ante un micrófono de pie en un acto al aire libre, rodeado de una multitud de niños y adultos">
-        <figcaption>En un acto al aire libre, rodeado de público. Foto: archivo familiar.</figcaption>
-      </figure>
-
-      <h3>Proyectos que se quedaron en el tintero</h3>
-      <p>Quiso hacer <em>Alicantinos con calle</em>: contar quiénes fueron las personas que dan nombre a las calles de Alicante. Y <em>Todo es posible</em>, su filosofía en un título: con un micrófono y una buena razón, la radio podía conseguir casi cualquier cosa.</p>
-
-      <h3>De la radio a la solidaridad</h3>
-      <p>Las responsabilidades directivas en Radiocadena y RNE le absorbieron, pero su compromiso no desapareció: en la entrevista ya era responsable de comunicación del Obispado y dirigía Cáritas en Alicante.</p>
-      <p>Coincidió con la crisis de Ruanda: Cáritas Alicante había enviado <strong>28 millones de pesetas</strong>. Pepe insistía en que la solidaridad no podía ser una reacción pasajera: lo difícil venía después, con las enfermedades, los huérfanos y la reconstrucción.</p>
-      <p>También miraba a su ciudad: familias sin poder pagar lo básico, mayores con pensiones que no daban para vivir, soledad y abandono. Defendía a los voluntarios de las parroquias, que conocían su barrio y detectaban lo que las instituciones no veían. Quien no puede esperar al mes que viene —si mañana le cortan la luz— necesita respuesta inmediata.</p>
-
-      <h3>Una misma vocación</h3>
-      <p>El joven que llegó a la radio casi por casualidad, el locutor todoterreno y el responsable de Cáritas comparten una misma manera de entender el trabajo: detrás de cada voz hay una persona, y detrás de cada necesidad, una historia que merece ser escuchada.</p>
-      <p class="cierre">Su comunicación nunca fue solamente hablar. Fue, sobre todo, escuchar, acercar y ayudar.</p>
     </div>
   </div>
 </section>
